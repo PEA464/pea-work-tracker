@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>PEA Work Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="shell"><aside class="side" id="side"><div class="brand"><div class="brandmark" id="brandIcon"></div><div><strong>PEA Work Tracker</strong><small>PLUAK DAENG</small></div></div><div class="navlabel">WORKSPACE</div><nav id="nav"></nav><div class="sidefoot"><span class="dot"></span>โหมดทดลอง • V0.2<br>ข้อมูลภายในเบราว์เซอร์</div></aside><main class="main"><header class="top"><div style="display:flex;align-items:center;gap:10px"><button class="btn mobilemenu" id="mobile" aria-label="เปิดเมนู">☰</button><div><strong id="crumb">ภาพรวมงาน</strong><br><small>การไฟฟ้าส่วนภูมิภาคสาขาปลวกแดง</small></div></div><div class="topright"><span class="statusline" id="clock"></span><span class="demo">● DEMO</span><div class="avatar" title="ผู้ใช้ทดลอง">PLD</div></div></header><div class="content" id="app"></div></main></div><dialog class="dialog" id="editor"><form id="taskForm"><div class="dialoghead"><h2 id="editorTitle">เพิ่มงาน</h2><button type="button" class="textbtn" id="closeEditor" aria-label="ปิด">✕</button></div><div class="dialogbody"><input type="hidden" name="id"><label class="wide">ชื่องาน<input name="name" required maxlength="180" placeholder="ระบุรายละเอียดงาน"></label><label>แผนก<select name="dept" required></select></label><label>ผู้รับผิดชอบ<input name="owner" required maxlength="100"></label><label>วันที่รับงาน<input name="start" type="date" required></label><label>กำหนดเสร็จ<input name="due" type="date" required></label><label>สถานะ<select name="status"></select></label><label>ความคืบหน้า (%)<input name="progress" type="number" min="0" max="100" required></label><label>ความเร่งด่วน<select name="priority"><option>ปกติ</option><option>เร่งด่วน</option></select></label><label class="wide">หมายเหตุ<textarea name="note" maxlength="1000"></textarea></label></div><div class="dialogfoot"><button type="button" class="btn danger hidden" id="archiveBtn">ยกเลิกงาน</button><button type="button" class="btn" id="cancelEditor">ปิด</button><button class="btn primary" type="submit">บันทึกข้อมูล</button></div></form></dialog><div class="toast hidden" id="toast" role="status"></div><input type="file" id="importFile" accept=".json,application/json" class="hidden">
+  <script src="app.js"></script>
+</body>
+</html>
